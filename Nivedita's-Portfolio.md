@@ -1,5 +1,6 @@
 # About Nivedita
 ## Personal Details
+![Nivedita Photo](https://github.com/niveditapal/Learninggithub/blob/main/np.jpg)
 |||
 |---|---|
 | Name: | Nivedita Pal |
