@@ -9,3 +9,9 @@
 |Date of Birth:|30/04/1970|
 |Nationality:|Indian|
 |Religion:|Hindu|
+## Educational Details
+## Professional Details
+
+                                                                          
+_For queries mail to : _ 
+[niveditapal30@gmail.com](mailto:niveditapal30@gmail.com)
