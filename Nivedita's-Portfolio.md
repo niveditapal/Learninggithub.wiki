@@ -11,5 +11,5 @@
 |Religion:|Hindu|
 ## Educational Details
 ## Professional Details                                                                       
-_For queries mail to : _ 
+_For queries mail to :_ 
 [niveditapal30@gmail.com](mailto:niveditapal30@gmail.com)
